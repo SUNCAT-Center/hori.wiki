@@ -1,3 +1,3 @@
 Welcome to the hori wiki!
 
-Documentation at [hori.readthedocs.com](http://hori.readthedocs.com)
+Documentation at [hori.readthedocs.org](http://hori.readthedocs.org)
